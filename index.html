@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos por WhatsApp</title>
+    <style>
+        /* ===== RESET & BASE ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #075e54, #128c7e, #25d366);
+            background-size: 400% 400%;
+            animation: gradientMove 8s ease infinite;
+            color: #fff;
+            padding: 20px;
+        }
+
+        @keyframes gradientMove {
+            0%   { background-position: 0% 50%; }
+            50%  { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* ===== CARD PRINCIPAL ===== */
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 24px;
+            padding: 50px 40px;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+            animation: fadeInUp 1s ease;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== ICONO WHATSAPP ===== */
+        .whatsapp-icon {
+            width: 100px;
+            height: 100px;
+            background: #25d366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 30px;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4); }
+            50%      { transform: scale(1.08); box-shadow: 0 15px 40px rgba(37, 211, 102, 0.6); }
+        }
+
+        .whatsapp-icon svg {
+            width: 55px;
+            height: 55px;
+            fill: #fff;
+        }
+
+        /* ===== TEXTOS ===== */
+        .card h1 {
+            font-size: 2rem;
+            margin-bottom: 12px;
+            font-weight: 700;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        .card p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 35px;
+            opacity: 0.9;
+        }
+
+        .phone-number {
+            font-size: 1.3rem;
+            font-weight: 600;
+            background: rgba(255,255,255,0.15);
+            padding: 10px 20px;
+            border-radius: 12px;
+            display: inline-block;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+
+        /* ===== BOTÓN ===== */
+        .btn-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: #25d366;
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 700;
+            padding: 18px 45px;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-whatsapp:hover {
+            background: #20bd5a;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(37, 211, 102, 0.6);
+        }
+
+        .btn-whatsapp:active {
+            transform: translateY(0);
+        }
+
+        .btn-whatsapp svg {
+            width: 28px;
+            height: 28px;
+            fill: #fff;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            margin-top: 30px;
+            font-size: 0.85rem;
+            opacity: 0.6;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 550px) {
+            .card {
+                padding: 35px 25px;
+            }
+            .card h1 {
+                font-size: 1.5rem;
+            }
+            .card p {
+                font-size: 1rem;
+            }
+            .btn-whatsapp {
+                padding: 15px 30px;
+                font-size: 1rem;
+            }
+            .phone-number {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+
+        <!-- Icono WhatsApp -->
+        <div class="whatsapp-icon">
+            <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16.004 0C7.164 0 0 7.163 0 16.004c0 2.823 0.737 5.576 2.137 8.004L0.074 32l8.196-2.052a15.95 15.95 0 0 0 7.734 1.988h0C24.837 31.936 32 24.774 32 16.004 32 7.163 24.837 0 16.004 0zm0 29.136a13.14 13.14 0 0 1-6.71-1.848l-0.48-0.288-4.98 1.248 1.332-4.86-0.312-0.492A13.14 13.14 0 0 1 2.8 16.004c0-7.284 5.928-13.212 13.212-13.212 7.284 0 13.2 5.928 13.2 13.212 0 7.284-5.916 13.132-13.212 13.132zm7.236-9.9c-0.396-0.198-2.34-1.152-2.7-1.284-0.36-0.132-0.624-0.198-0.888 0.198-0.264 0.396-1.02 1.284-1.248 1.548-0.228 0.264-0.456 0.3-0.852 0.096-0.396-0.198-1.668-0.612-3.18-1.956-1.176-1.044-1.968-2.34-2.196-2.736-0.228-0.396-0.024-0.612 0.168-0.804 0.18-0.18 0.396-0.456 0.588-0.684 0.198-0.228 0.264-0.396 0.396-0.66 0.132-0.264 0.066-0.492-0.03-0.684-0.096-0.198-0.888-2.136-1.212-2.916-0.312-0.756-0.636-0.654-0.888-0.666l-0.756-0.012c-0.264 0-0.684 0.096-1.044 0.492-0.36 0.396-1.368 1.344-1.368 3.276s1.404 3.804 1.596 4.068c0.198 0.264 2.76 4.212 6.684 5.904 0.936 0.402 1.668 0.642 2.238 0.822 0.936 0.3 1.788 0.258 2.46 0.156 0.756-0.114 2.34-0.96 2.664-1.884 0.336-0.924 0.336-1.716 0.234-1.884-0.096-0.168-0.36-0.264-0.756-0.456z"/>
+            </svg>
+        </div>
+
+        <!-- Título -->
+        <h1>¡Escríbenos por WhatsApp!</h1>
+
+        <!-- Descripción -->
+        <p>
+            Estamos listos para atenderte. Toca el botón de abajo
+            y envíanos un mensaje directamente.
+        </p>
+
+        <!-- Número -->
+        <div class="phone-number">
+            📱 +52 33 1662 6125
+        </div>
+
+        <br><br>
+
+        <!-- Botón con enlace a WhatsApp -->
+        <a href="https://wa.me/523316626125?text=Hola%2C%20me%20gustar%C3%ADa%20obtener%20m%C3%A1s%20informaci%C3%B3n."
+           class="btn-whatsapp"
+           target="_blank"
+           rel="noopener noreferrer">
+            <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16.004 0C7.164 0 0 7.163 0 16.004c0 2.823 0.737 5.576 2.137 8.004L0.074 32l8.196-2.052a15.95 15.95 0 0 0 7.734 1.988h0C24.837 31.936 32 24.774 32 16.004 32 7.163 24.837 0 16.004 0zm0 29.136a13.14 13.14 0 0 1-6.71-1.848l-0.48-0.288-4.98 1.248 1.332-4.86-0.312-0.492A13.14 13.14 0 0 1 2.8 16.004c0-7.284 5.928-13.212 13.212-13.212 7.284 0 13.2 5.928 13.2 13.212 0 7.284-5.916 13.132-13.212 13.132z"/>
+            </svg>
+            Enviar Mensaje
+        </a>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>© 2025 — Todos los derechos reservados</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
